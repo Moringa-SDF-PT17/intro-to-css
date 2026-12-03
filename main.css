@@ -1,0 +1,74 @@
+/* 1. Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 18px; /* It sets 1rem = 18px */
+    scroll-behavior: smooth;
+}
+
+/* 2. Type / Element selector (Match all matching tags) */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.4;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+h1, h2, h3 {
+    color: #0f172a;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.2rem;
+}
+
+/* 3. Class selector (Match all elements with that class) */
+.card {
+    background-color: white;
+    border-radius: 8px;
+}
+
+/* 4. ID Selector */
+#register {
+    background-color: #f1f5f9;
+}
+
+/* 5. Descendant Combinator selector */
+nav a {
+    text-decoration: none;
+}
+
+/* 6. Child combinator selector */
+nav > ul {
+    list-style: none;
+}
+
+.input-group {
+    border: 2px dashed #e3b80e;
+}
+
+/* 7. Attribute selector */
+input[type="text"],
+input[type="email"]{
+    border: 1px solid #cbd5e1;
+}
+
+
+
+/* 8. Pseudo-Class selector */
+nav a:hover {
+    text-decoration: underline;
+    color: #93c5fd;
+}
+
+input:focus {
+    outline: 2px solid rgba(0,0,255, 0.2);
+}

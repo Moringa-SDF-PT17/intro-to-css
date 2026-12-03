@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nairobi DevSummit 2026 — Official Portal</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <header>
+    <h1>Nairobi DevSummit 2026</h1>
+    <p>Building Resilient Software Systems — <time datetime="2026-12-15">December 15, 2026</time></p>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#register">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main>
+    <section id="about">
+      <h2>About the Summit</h2>
+      <p>
+        Join 500+ engineers for a full day of hands-on labs covering
+        <strong>modern web standards</strong>, <em>distributed systems</em>, and
+        <mark>developer tooling</mark>.
+      </p>
+      <figure>
+        <img src="https://via.placeholder.com/700x200" alt="Conference venue banner">
+        <figcaption>Hosted at the Innovation Hub Main Auditorium.</figcaption>
+      </figure>
+    </section>
+
+    <section id="schedule">
+      <h2>Session Schedule</h2>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Time</th>
+            <th scope="col">Topic</th>
+            <th scope="col">Room</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>09:30</td>
+            <td>Deep Dive: Semantic HTML5 &amp; Accessibility</td>
+            <td>Hall A</td>
+          </tr>
+          <tr>
+            <td>11:30</td>
+            <td>Git Internals &amp; Branching Strategies</td>
+            <td>Lab 2</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <aside>
+      <h3>Venue Quick Info</h3>
+      <dl>
+        <dt>Wi-Fi Network</dt>
+        <dd><code>DevSummit_Guest</code></dd>
+        <dt>Seat Availability</dt>
+        <dd><progress value="85" max="100">85%</progress> (85% Booked)</dd>
+      </dl>
+    </aside>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details>
+        <summary>Are recordings provided after the event?</summary>
+        <p>Yes, all registered attendees receive slide decks and video links via email.</p>
+      </details>
+      <details>
+        <summary>Is there a student discount?</summary>
+        <p>Students with a valid university email attend completely free.</p>
+      </details>
+    </section>
+
+    <section id="register">
+      <h2>Reserve Your Seat</h2>
+      <form action="#" method="POST">
+        <fieldset>
+          <legend>Attendee Registration</legend>
+          <p>
+            <label for="reg-name">Full Name:</label><br>
+            <input type="text" id="reg-name" name="name" class="input-group" required>
+          </p>
+          <p>
+            <label for="reg-email">Email Address:</label><br>
+            <input type="email" id="reg-email" name="email" required>
+          </p>
+          <p>
+            <label for="reg-role">Role:</label><br>
+            <select id="reg-role" name="role">
+              <option value="student">Student</option>
+              <option value="junior">Junior Developer</option>
+              <option value="senior">Senior Engineer</option>
+            </select>
+          </p>
+          <p>
+            <input type="checkbox" id="reg-terms" name="terms" required>
+            <label for="reg-terms">I agree to the Conference Code of Conduct.</label>
+          </p>
+          <button type="submit">Submit Registration</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 Nairobi DevSummit. Built with pure semantic HTML5.</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
+
