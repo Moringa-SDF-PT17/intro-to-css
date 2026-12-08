@@ -1,0 +1,100 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 18px; /* It sets 1rem = 18px */
+    scroll-behavior: smooth;
+}
+
+/* 2. Type / Element selector (Match all matching tags) */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.4;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+/* Header and Naviagation */
+header {
+    background-color: #0f172a;
+    color: #f8fafc;
+    padding: 2.5rem 1.5rem 1.5rem;
+    text-align: center;
+    border-bottom: 4px solid #2563eb;
+}
+
+header h1 {
+    font-size: 2.25rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.02em; /* TODO: Find out what `em` value represents */
+}
+
+header p {
+    color: #94a3b8;
+    margin-bottom: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 0.75rem;
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background-color: #1e293b;
+    color: #60a5fa;
+}
+
+/* Main Section */
+
+main {
+    max-width: 860px;
+    margin: 3rem auto;
+    padding: 0 1rem;
+}
+
+section, aside {
+    background-color: white;
+    border: 1px solid #434445;
+    border-radius: 10px;
+    padding: 1.75rem;
+    margin-bottom: 1.75rem;
+}
+
+aside {
+    background-color: #eff6ff;
+    border-left: 5px solid #2563eb;
+}
+
+h2 {
+    color: #0f172a;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}

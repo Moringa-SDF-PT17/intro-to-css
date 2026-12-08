@@ -48,3 +48,25 @@ Relative Units - Measurements that scale proportionally across the interface
 - Hexadecimal code - (Combination of A - F & 0 - 9)
 - RGB / RGBA -
 - *HSL (Hue, Saturation, Lightness)
+
+## Box Model
+
+Every element on the HTML document is a rectangular box:
+
+1. Content - The text, image, or child elements
+2. Padding - Transparent breathing room within/inside the border, pushing content inward
+3. Border - The visible frame around the content and padding.
+4. Margin - Transparent outer spacing separating this box from neighboring elements/boxes
+
+### Types of Box Models
+
+Indicate how an element's total width and height are calculated
+
+1. content-box -> default
+
+    Applies dimensions only to the inner content area
+
+2. border-box
+
+    Applies dimensions to the inner content area plus padding and border
+

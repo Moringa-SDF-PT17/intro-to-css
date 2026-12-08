@@ -72,3 +72,13 @@ nav a:hover {
 input:focus {
     outline: 2px solid rgba(0,0,255, 0.2);
 }
+
+.box-demo {
+    /* border-width: 2px;
+    border-style: solid;
+    border-color: chartreuse; */
+    border: 2px solid rebeccapurple;
+    padding: 1rem 2rem 1.5rem 2rem;
+    border-width: 12px 2px 4px 2px;
+    margin: 2rem auto;
+}
