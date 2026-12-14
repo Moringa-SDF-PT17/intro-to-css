@@ -70,3 +70,22 @@ Data Type = A form in which information is represented in a computer program
     c. Greater or Equal / Less or Equal
 
 3. Assignment Operator - Give values to variables
+4. Logical Operators - Used to make logical decisions based on boolean values
+
+    a. AND (&&) - Evaluates to true if and only if both boolean values evaluate to true
+
+    b. OR (||) - Evaluates to true when either condition is true
+
+## Control Flow
+
+- Structures that determine/regulate how code is executed by the interpreter
+
+### Examples
+
+1. if - else
+2. switch - check through multiple possible options
+
+Structures we use for repetitive work
+3. while
+4. for
+
